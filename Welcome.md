@@ -1,5 +1,3 @@
-# Welcome
-
 Welcome to the DevTools wiki!
 
 * [[DevTools Overview|DevTools-Overview]]
@@ -8,3 +6,4 @@ Welcome to the DevTools wiki!
 
 * [[Chromium Backend|Chromium-Backend]]
 
+* [[inspector_protocol|inspector_protocol]]
