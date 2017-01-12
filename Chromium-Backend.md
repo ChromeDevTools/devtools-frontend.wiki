@@ -1,5 +1,5 @@
-Chromium backend is implemented by `content` layer. It allows a `client`
-(**frontend** in our terminology) to attach, detach and send/receive messages.
+Chromium backend is implemented by `content` layer. It allows [[frontend|Frontend]] (called `client`
+inside of backend implementation) to attach, detach and send/receive messages.
 The inspectable entities are:
 * web page with all local frames it contains;
 * cross-process subframe with all local frames it contains;
