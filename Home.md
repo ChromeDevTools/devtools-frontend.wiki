@@ -1,9 +1,8 @@
-Welcome to the DevTools wiki!
+## Welcome to the DevTools wiki!
 
+### Overview
 
-### DevTools Overview
-
-Developer Tools consist of four main parts:
+Developer Tools consist of 4 main parts:
 
 * The [[protocol|Protocol]] (usually referred to as Remote Debugging Protocol) defines the debugging (inspection) capabilities. [[Backend|Chromium-Backend]] and [[frontend|Frontend]] talk to each other using this protocol. It's divided into **domains** which represent semantical aspects of the inspected entity. Each domain defines types, commands (messages sent from frontend to backend) and events (messages sent from backend to frontend). The protocol operates over [json rpc 2.0](http://www.jsonrpc.org/specification).
 
