@@ -10,7 +10,7 @@ Developer Tools consist of 4 main parts:
 
 * The [[frontend|Frontend]] usually connects to a backend and uses [[protocol|Protocol]] to do useful work. It could be showing UI to the user (as Developers Tools do) or perform automation testing or audit the page or do something completely different.
 
-* The **message channel** is a way to send [[protocol|Protocol]] messages between backend and frontend.
+* The [[message channel|Message-Channels]] is a way to send [[protocol|Protocol]] messages between backend and frontend.
 
 
 ### More topics
