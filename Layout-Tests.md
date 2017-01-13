@@ -1,4 +1,4 @@
-# Layout Tests
+## Overview
 
 DevTools relies on a suite of integration tests called "layout tests". While they were originally intended for the Blink (formerly WebKit) rendering engine to catch visual regressions, they have been re-purposed to test DevTools functionality. They rely on golden tests which means that test results are compared to a baseline (e.g. golden file or -expected.txt).
 
@@ -6,6 +6,8 @@ DevTools relies on a suite of integration tests called "layout tests". While the
 Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/third_party/WebKit/LayoutTests/?q=LayoutTests&sq=package:chromium)
 
 ```inspector inspector-protocol inspector-enabled http/tests/inspector http/tests/inspector-protocol http/tests/inspector-enabled http/tests/inspector-unit```
+
+## Debugging Tests
 
 ### Debugging Standard Layout Tests
 
@@ -38,7 +40,7 @@ Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/thi
 4\. Open [http://localhost:9222](http://localhost:9222) in a stable/beta/canary Chrome, click the single link to open the devtools with the test loaded.
      You will need to replace devtools.html with inspector.html in your URL (or you can use local chrome inspection of content_shell from chrome://inspect instead)
 
-5\. In the loaded devtools, set required breakpoints and execute test() in the console to actually start the test.
+5\. In the loaded devtools, set required breakpoints and execute `test()` in the console to actually start the test.
 
 ### Debugging inspector-unit Layout Tests
 1. Run from the chromium/src folder:
@@ -49,6 +51,8 @@ third_party/WebKit/Tools/Scripts/run-blink-httpd
 [http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/<TEST-NAME>.js](http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/<TEST-NAME>.js)
 
 Tip: remove "/debug/" from the URL path to debug the release mode version (useful when a test only fails in release mode)
+
+## Other Tips
 
 ### Bookmark to copy command to rerun failed layout tests:
 Create bookmark with [the script in this gist](https://gist.github.com/wwwillchen/b8792d485fde465430aab1288db1e7e0). On click by this bookmark on the page with layout test results, it will copy command to rerun failed tests like blink/tools/run_layout_tests.py {test names}. Paste this command in chromium/src directory and hit enter.
