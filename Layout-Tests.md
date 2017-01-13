@@ -10,33 +10,41 @@ Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/thi
 ### Debugging Standard Layout Tests
 
 1. Modify the test code as follows:
-      BEFORE:
+
+**BEFORE:**
 ```
       function test() {
           /* TEST CODE */
       }
 ```
-    AFTER:
+    
+**AFTER:**
 ```
       window.debugTest = true;
       function test() {
           /* TEST CODE */
       }
 ```
+
 2a. Run from the chromium/src folder: 
 ```npm run debug-test -- inspector/test-name.html```
-OR
+
+**OR**
+
 2b. If you need to debug an `http/tests/inspector` test, start `third_party/WebKit/Tools/Scripts/run-blink-httpd` now.
+
 3b. Run content_shell: ```out/Release/content_shell --remote-debugging-port=9222 --debug-devtools --run-layout-test path/to/test.html```
 
-4. Open [http://localhost:9222](http://localhost:9222) in a stable/beta/canary Chrome, click the single link to open the devtools with the test loaded.
+4\. Open [http://localhost:9222](http://localhost:9222) in a stable/beta/canary Chrome, click the single link to open the devtools with the test loaded.
      You will need to replace devtools.html with inspector.html in your URL (or you can use local chrome inspection of content_shell from chrome://inspect instead)
 
-5. In the loaded devtools, set required breakpoints and execute test() in the console to actually start the test.wh
+5\. In the loaded devtools, set required breakpoints and execute test() in the console to actually start the test.
 
 ### Debugging inspector-unit Layout Tests
 1. Run from the chromium/src folder:
-```third_party/WebKit/Tools/Scripts/run-blink-httpd```
+```
+third_party/WebKit/Tools/Scripts/run-blink-httpd
+```
 2. Navigate to:
 [http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/<TEST-NAME>.js](http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/<TEST-NAME>.js)
 
