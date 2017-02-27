@@ -13,12 +13,17 @@ An array of objects with a type property. Extensions can be queried through the 
 
 ```
 {
-    type: "setting",
-    settingName: "interdimensionalWarpEnabled",
-    settingType: "boolean"
-    defaultValue: false,
-    storageType: "session"
-    title: "Show web pages from other dimensions"
+    "extensions": [
+        {
+            type: "setting",
+            settingName: "interdimensionalWarpEnabled",
+            settingType: "boolean"
+            defaultValue: false,
+            storageType: "session"
+            title: "Show web pages from other dimensions"
+        },
+        ...
+    ]
 }
 ```
 
