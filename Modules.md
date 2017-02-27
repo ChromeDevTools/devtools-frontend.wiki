@@ -9,5 +9,17 @@ An array of non-javascript files used by this module
 ###dependencies
 An array of other modules used by this module
 ###extensions
-An array of objects with a type property. Extensions can be queried through the runtime system, and accessed by code in any module.
+An array of objects with a type property. Extensions can be queried through the runtime system, and accessed by code in any module.  Examples of type include "setting", "view", "context-menu-item".  Settings that appear in the settings screen (DevTools > F2 or via the menu) can be registered like so:
 
+```
+{
+    type: "setting",
+    settingName: "interdimensionalWarpEnabled",
+    settingType: "boolean"
+    defaultValue: false,
+    storageType: "session"
+    title: "Show web pages from other dimensions"
+}
+```
+
+Settings can be stored in a global preferences store (default), localStorage, or a temporary session store.
