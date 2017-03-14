@@ -48,7 +48,7 @@ Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/thi
 third_party/WebKit/Tools/Scripts/run-blink-httpd
 ```
 2. Navigate to:
-[http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/<TEST-NAME>.js](http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js)
+[http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js](http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js)
 
 Tip: remove "/debug/" from the URL path to debug the release mode version (useful when a test only fails in release mode)
 
