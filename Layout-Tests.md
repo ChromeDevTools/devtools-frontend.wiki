@@ -1,6 +1,6 @@
 ## Overview
 
-DevTools relies on a suite of integration tests called "layout tests". While they were originally intended for the Blink (formerly WebKit) rendering engine to catch visual regressions, they have been re-purposed to test DevTools functionality. They rely on golden tests which means that test results are compared to a baseline (e.g. golden file or -expected.txt).
+DevTools relies on a suite of integration tests called "layout tests". While they were originally intended for the Blink (formerly WebKit) rendering engine to catch visual regressions, they have been re-purposed to test DevTools functionality. They rely on golden files which means that test results are compared to a baseline (e.g. {$TEST_NAME}-expected.txt).
 
 ### Folders for Layout Tests
 Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/third_party/WebKit/LayoutTests/?q=LayoutTests&sq=package:chromium)
