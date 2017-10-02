@@ -42,7 +42,7 @@ Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/thi
 
 5\. In the loaded devtools, set required breakpoints and execute `test()` in the console to actually start the test.
 
-### Debugging inspector-unit Layout Tests
+### Debugging Unit Tests
 1. Run a DevTools unit test in debug mode:
 ```
 dtrun test -d http/tests/devtools/unit/tabbed-pane.js
