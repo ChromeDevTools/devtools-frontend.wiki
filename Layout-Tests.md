@@ -48,7 +48,7 @@ Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/thi
 dtrun test -d http/tests/devtools/unit/tabbed-pane.js
 ```
 2. Navigate to:
-[http://localhost:8080/inspector-sources/debug/integration_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js](http://localhost:8080/inspector-sources/debug/integration_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js)
+[http://localhost:8080/inspector-sources/debug/integration_test_runner.html?experiments=true&test=http://localhost:8080/devtools/unit/tabbed-pane.js](http://localhost:8080/inspector-sources/debug/integration_test_runner.html?experiments=true&test=http://localhost:8080/devtools/unit/tabbed-pane.js)
 3. You need a remote debugging connection so go to localhost:9222, click on "inspected-page.html", and copy the ws query parameter (e.g. ws=localhost:9222/devtools/page/25e98ef3-23d8-4a70-9892-48e779ecefd4) and append it to the integration_test_runner.html tab as "&ws=${YOUR_WEBSOCKET_CONNECTION_HASH}"
 4. Open DevTools (so DevTools on DevTools) and then run `test()` in Console.
 
