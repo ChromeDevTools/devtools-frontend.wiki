@@ -5,7 +5,7 @@ DevTools relies on a suite of integration tests called "layout tests". While the
 ### Folders for Layout Tests
 Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/third_party/WebKit/LayoutTests/?q=LayoutTests&sq=package:chromium)
 
-```inspector inspector-protocol inspector-enabled http/tests/inspector http/tests/inspector-protocol http/tests/inspector-enabled http/tests/inspector-unit```
+```inspector-protocol http/tests/inspector-protocol http/tests/devtools```
 
 ## Debugging Tests
 
@@ -43,12 +43,14 @@ Within [third_party/WebKit/LayoutTests](https://cs.chromium.org/chromium/src/thi
 5\. In the loaded devtools, set required breakpoints and execute `test()` in the console to actually start the test.
 
 ### Debugging inspector-unit Layout Tests
-1. Run from the chromium/src folder:
+1. Run a DevTools unit test in debug mode:
 ```
-third_party/WebKit/Tools/Scripts/run-blink-httpd
+dtrun test -d http/tests/devtools/unit/tabbed-pane.js
 ```
 2. Navigate to:
-[http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js](http://localhost:8080/inspector-sources/debug/unit_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js)
+[http://localhost:8080/inspector-sources/debug/integration_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js](http://localhost:8080/inspector-sources/debug/integration_test_runner.html?experiments=true&test=http://localhost:8080/inspector-unit/TEST-NAME.js)
+3. You need a remote debugging connection so go to localhost:9222, click on "inspected-page.html", and copy the ws query parameter (e.g. ws=localhost:9222/devtools/page/25e98ef3-23d8-4a70-9892-48e779ecefd4) and append it to the integration_test_runner.html tab as "&ws=${YOUR_WEBSOCKET_CONNECTION_HASH}"
+4. Open DevTools (so DevTools on DevTools) and then run `test()` in Console.
 
 Tip: remove "/debug/" from the URL path to debug the release mode version (useful when a test only fails in release mode)
 
