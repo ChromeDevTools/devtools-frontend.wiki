@@ -9,19 +9,26 @@
 * template strings
 * Map, Set data structures
 * Symbols
+* object destructuring (non-nested case: `var {foo, bar} = result`)
+* spread operator
+* relying on named functions to hoist, e.g.
+`{`
+  `update();`
+  `function update() {...}`
+`}`
+
 
 ### Not Allowed
 
 * const and let
 * ES modules
-* object destructuring
+* object destructuring (nested case: `var {foo: bar: {baz}} = result`)
 * array destructuring
-* spread operator
 * default parameter values
 * object property shorthand 
+* getter & setter (still exists in codebase, but discouraged)
+
 
 ### Not sure
 > Can someone slot these ones in the correct bucket?
-
-* rest operator
-* getter & setter
+* rest parameter
