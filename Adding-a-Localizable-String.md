@@ -78,7 +78,7 @@ Before proceeding, make sure you know the different [localization APIs](https://
         description = ls`first part`
       ```
    7. If your string contains leading or trailing white space, it's usually an indication that it's half of a sentence. This decreases localizability as it's essentially concatenating. Modify it so that it doesn't contain leading or trailing white space anymore if you can.
-   8. Do not use nested template literals. This is due to a limitation of the release minifier. For more info see #22558220
+   8. Do not use nested template literals. This is due to a limitation of the release minifier. For more info see https://crbug.com/973285.
       ```javascript
       // ❌
       UI.Fragment.build`<a>${ls`Learn more`}</a>`
