@@ -9,7 +9,7 @@ When you introduce a new UI string or modify an existing one that will be displa
 - [Adding a GRD file](#adding-a-grd-file)
 
 ## Adding a string
-Before proceeding, make sure you know the different [localization APIs](https://github.com/ChromeDevTools/devtools-frontend/wiki/Localization-APIs) and know which one you should use.
+Before proceeding, make sure you know the different [[localization APIs|]] and know which one you should use.
 
 ### Frontend source code
 
@@ -101,7 +101,7 @@ Before proceeding, make sure you know the different [localization APIs](https://
 1. Run any of the following commands to have new strings automatically added to the corresponding grdp file:
   - `git cl presubmit --upload`, or
   - `node scripts/check_localizable_resources.js --autofix` under the devtools folder
-2. Manually add information to the new grdp message. See [Adding information to grdp files](https://github.com/ChromeDevTools/devtools-frontend/wiki/Adding-Descriptive-Information-to-GRDP-Messages)
+2. Manually add information to the new grdp message. See [[Adding Descriptive Information to GRDP Messages|]].
 
 ## Modifying a string
 Follow the above steps.
