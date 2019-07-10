@@ -16,3 +16,4 @@ Developer Tools consist of 4 main parts:
 ### More topics
 
 * [[inspector_protocol|inspector_protocol]]
+* [[Localization|Localization]]
