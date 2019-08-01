@@ -13,7 +13,7 @@ DevTools relies on a suite of integration tests called "layout tests". While the
 
 ### Debugging Standard Layout Tests
 
-1. Modify the test code as follows:
+Modify the test code as follows:
 
 ```diff
 +     window.debugTest = true;
@@ -22,18 +22,18 @@ DevTools relies on a suite of integration tests called "layout tests". While the
       }
 ```
 
-2a. Run from the chromium/src folder: 
-```npm run debug-test -- http/tests/devtools/test-name.html```
+If you need to debug an `http/tests/devtools` test, start `third_party/blink/tools/run_blink_httpd.py`
 
-**OR**
+Run content_shell: `out/Release/content_shell --remote-debugging-port=9222 --debug-devtools --run-web-tests "http://localhost:8000/devtools/path/to/test.js"`
 
-2b. If you need to debug an `http/tests/devtools` test, start `third_party/WebKit/Tools/Scripts/run-blink-httpd` now.
+Open [`http://localhost:9222`](http://localhost:9222) in a stable/beta/canary Chrome, click the `integration_test_runner.html` link. (You will need to replace `devtools.html` with `inspector.html` in your URL (or you can use local chrome inspection of content_shell from `chrome://inspect` instead))
 
-3b. Run content_shell: ```out/Release/content_shell --remote-debugging-port=9222 --debug-devtools --run-layout-test path/to/test.html```
+In the loaded devtools, set required breakpoints and execute `test()` in the console to actually start the test.
 
-4\. Open [`http://localhost:9222`](http://localhost:9222) in a stable/beta/canary Chrome, click the single link to open the devtools with the test loaded. You will need to replace `devtools.html` with `inspector.html` in your URL (or you can use local chrome inspection of content_shell from `chrome://inspect` instead)
 
-5\. In the loaded devtools, set required breakpoints and execute `test()` in the console to actually start the test.
+
+Note: `npm run debug-test -- http/tests/devtools/test-name.html` apparently shortcuts some of these steps.
+
 
 ### Debugging Unit Tests
 1. Run a DevTools unit test in debug mode:
