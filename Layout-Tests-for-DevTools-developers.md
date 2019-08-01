@@ -13,7 +13,7 @@ DevTools relies on a suite of integration tests called "web_tests", though they 
 
 ### Debugging Standard Layout Tests
 
-From the `blink/renderer/devtools/` folder, run: `npm test -- -d http/tests/devtools/path/to/test.js
+From the `blink/renderer/devtools/` folder, run: `npm test -- -d http/tests/devtools/path/to/test.js`
 
 Open [`http://localhost:9222`](http://localhost:9222) in a stable/beta/canary Chrome, click the `integration_test_runner.html` link.
 
