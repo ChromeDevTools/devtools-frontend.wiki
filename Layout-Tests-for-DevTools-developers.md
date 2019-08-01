@@ -1,8 +1,8 @@
 ## Overview
 
-DevTools relies on a suite of integration tests called "layout tests". While they were originally intended for the Blink (formerly WebKit) rendering engine to catch visual regressions, they have been re-purposed to test DevTools functionality. They rely on golden files which means that test results are compared to a baseline (e.g. {`$TEST_NAME}-expected.txt`).
+DevTools relies on a suite of integration tests called "web_tests", though they were previously called "layout tests". While they were originally intended for the Blink (formerly WebKit) rendering engine to catch visual regressions, they have been re-purposed to test DevTools functionality. They rely on golden files which means that test results are compared to a baseline (e.g. {`$TEST_NAME}-expected.txt`).
 
-**Folders for Layout Tests**
+**Folders for Web Tests**
 * [third_party/blink/web_tests/http/tests/devtools/](https://cs.chromium.org/chromium/src/third_party/blink/web_tests/http/tests/devtools/)
 * [third_party/blink/web_tests/http/tests/inspector-protocol/](https://cs.chromium.org/chromium/src/third_party/blink/web_tests/http/tests/inspector-protocol/)
 * [third_party/blink/web_tests/inspector-protocol/](https://cs.chromium.org/chromium/src/third_party/blink/web_tests/inspector-protocol/)
@@ -13,26 +13,14 @@ DevTools relies on a suite of integration tests called "layout tests". While the
 
 ### Debugging Standard Layout Tests
 
-Modify the test code as follows:
+From the `blink/renderer/devtools/` folder, run: `npm test -- -d http/tests/devtools/path/to/test.js
 
-```diff
-+     window.debugTest = true;
-      function test() {
-          /* TEST CODE */
-      }
-```
-
-If you need to debug an `http/tests/devtools` test, start `third_party/blink/tools/run_blink_httpd.py`
-
-Run content_shell: `out/Release/content_shell --remote-debugging-port=9222 --debug-devtools --run-web-tests "http://localhost:8000/devtools/path/to/test.js"`
-
-Open [`http://localhost:9222`](http://localhost:9222) in a stable/beta/canary Chrome, click the `integration_test_runner.html` link. (You will need to replace `devtools.html` with `inspector.html` in your URL (or you can use local chrome inspection of content_shell from `chrome://inspect` instead))
+Open [`http://localhost:9222`](http://localhost:9222) in a stable/beta/canary Chrome, click the `integration_test_runner.html` link.
 
 In the loaded devtools, set required breakpoints and execute `test()` in the console to actually start the test.
 
 
-
-Note: `npm run debug-test -- http/tests/devtools/test-name.html` apparently shortcuts some of these steps.
+Note: `npm run debug-test -- http/tests/devtools/test-name.html` is equivalent to `npm test -- -d http/tests/devtools/test-name.html`.
 
 
 ### Debugging Unit Tests
