@@ -11,6 +11,7 @@
 * Map, Set data structures
 * Symbols
 * object destructuring (non-nested case: `var {foo, bar} = result`)
+* object property shorthand (`var a = {foo, bar}`)
 * spread/rest operator
 * default parameter values
 * relying on named functions to hoist, e.g.
