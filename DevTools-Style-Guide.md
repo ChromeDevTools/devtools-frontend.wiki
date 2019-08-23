@@ -25,7 +25,6 @@
 ### Not Allowed
 
 * ES modules
-* object property shorthand 
 * getter & setter (still exists in codebase, but discouraged)
 
 
