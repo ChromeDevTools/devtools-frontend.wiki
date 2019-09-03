@@ -27,5 +27,5 @@ Types of descriptive information:
 - Use `<ex></ex>` to add an example to a placeholder. Text between `<ex>` will be used as an example for the placeholder content.
 - Example: 
 ```xml
-Hey <ph name="USER_NAME">$1<ex>Joe</ex></ph>, you have <ph name="COUNT"><ex>10</ex>$2</ph> messages.
+Hey <ph name="USER_NAME">$1<ex>Joe</ex></ph>, you have <ph name="COUNT">$2<ex>10</ex></ph> messages.
 ```
